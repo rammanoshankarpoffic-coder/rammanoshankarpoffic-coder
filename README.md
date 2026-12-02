@@ -1,16 +1,67 @@
-## Hi there 👋
+<h1 align="center">Hi, I’m Rammanoshankar 👋</h1>
 
-<!--
-**rammanoshankarpoffic-coder/rammanoshankarpoffic-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Developer building AI-driven and full-stack solutions</b><br>
+  📍 Coimbatore, India
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rammanoshankarpoffic-coder&label=Profile%20views&color=1d4ed8&style=flat-square" alt="Profile views">
+  <img src="https://img.shields.io/github/followers/rammanoshankarpoffic-coder?style=flat-square&color=1d4ed8" alt="Followers">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+---
+
+## 👨‍💻 About Me
+
+I build practical software, from civic-tech apps to data analysis and machine learning projects. I enjoy turning real-world problems into working products, and I’m always learning something new in AI and full-stack development.
+
+- 🔭 Currently working on: AI and full-stack projects
+- 🌱 Learning: Machine Learning, Data Analysis, AI
+- 🏆 Built **localpulse** for the DevFusion 3.0 hackathon
+- 📫 Reach me: through my GitHub profile
+
+<!-- Add your LinkedIn here, for example:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1d4ed8?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/YOUR-ID)
 -->
+
+---
+
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-1d4ed8?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-f59e0b?style=for-the-badge&logo=javascript&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-ea580c?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-0f172a?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---|---|---|
+| [**localpulse**](https://github.com/rammanoshankarpoffic-coder/localpulse) | Civic issue reporting app built for the DevFusion 3.0 hackathon | JavaScript |
+| [**AI-INTERNSHIP-PROGRAM**](https://github.com/rammanoshankarpoffic-coder/AI-INTERNSHIP-PROGRAM) | Learning data analysis, machine learning and AI | Jupyter Notebook |
+| [**safescan**](https://github.com/rammanoshankarpoffic-coder/safescan) | Python project | Python |
+| [**safewitness-backend**](https://github.com/rammanoshankarpoffic-coder/safewitness-backend) | Backend project | JavaScript |
+| [**Mirror-Analyzer**](https://github.com/rammanoshankarpoffic-coder/Mirror-Analyzer) | Python project | Python |
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rammanoshankarpoffic-coder&show_icons=true&theme=default&hide_border=true&title_color=1d4ed8&icon_color=1d4ed8" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rammanoshankarpoffic-coder&layout=compact&theme=default&hide_border=true&title_color=1d4ed8" alt="Top languages">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rammanoshankarpoffic-coder&theme=default&hide_border=true&ring=1d4ed8&fire=1d4ed8&currStreakLabel=1d4ed8" alt="GitHub streak">
+</p>
+
+---
+
+<p align="center">
+  ⭐ Thanks for visiting my profile!
+</p>
