@@ -52,8 +52,9 @@ I build practical software, from civic-tech apps to data analysis and machine le
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rammanoshankarpoffic-coder&show_icons=true&theme=default&hide_border=true&title_color=1d4ed8&icon_color=1d4ed8" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rammanoshankarpoffic-coder&layout=compact&theme=default&hide_border=true&title_color=1d4ed8" alt="Top languages">
+  <img src="https://img.shields.io/badge/Public%20Repos-11-1d4ed8?style=for-the-badge&logo=github&logoColor=white" alt="Public repos">
+  <img src="https://img.shields.io/badge/Main%20Languages-Python%20%7C%20JavaScript%20%7C%20Jupyter-0f172a?style=for-the-badge" alt="Main languages">
+  <img src="https://img.shields.io/github/followers/rammanoshankarpoffic-coder?style=for-the-badge&color=1d4ed8&logo=github&logoColor=white" alt="Followers">
 </p>
 
 <p align="center">
